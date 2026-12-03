@@ -13,16 +13,6 @@
             "hash": "ffeaceda5ec6115e531d3e821c7bc90d5394c7170eab0b54922100566a422fc4"
         }
     },
-    "autoupdate": {
-        "architecture": {
-            "64bit": {
-                "url": "https://github.com/INCY-DEV/incy-platforms/releases/download/desktop-v$version/incy-windows-portable.zip"
-            },
-            "arm64": {
-                "url": "https://github.com/INCY-DEV/incy-platforms/releases/download/desktop-v$version/incy-windows-portable.zip"
-            }
-        }
-    },
     "checkver": {
         "url": "https://raw.githubusercontent.com/INCY-DEV/incy-platforms/main/RELEASE.json",
         "jsonpath": "$.desktop.version"
