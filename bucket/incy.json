@@ -6,11 +6,11 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/INCY-DEV/incy-platforms/releases/download/desktop-v3.9.0/incy-windows-portable.zip",
-            "hash": "ffeaceda5ec6115e531d3e821c7bc90d5394c7170eab0b54922100566a422fc4"
+            "hash": "a76b49b3720c5bb0d0552e6d06bb4717d8c81ae0ae7bf72638c96ec3a30eab1b"
         },
         "arm64": {
             "url": "https://github.com/INCY-DEV/incy-platforms/releases/download/desktop-v3.9.0/incy-windows-portable.zip",
-            "hash": "ffeaceda5ec6115e531d3e821c7bc90d5394c7170eab0b54922100566a422fc4"
+            "hash": "a76b49b3720c5bb0d0552e6d06bb4717d8c81ae0ae7bf72638c96ec3a30eab1b"
         }
     },
     "checkver": {
